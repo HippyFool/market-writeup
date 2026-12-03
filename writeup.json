@@ -1,1 +1,20 @@
-{"version": 1, "written_at": "2026-12-02T10:05:18Z", "digest_built": "2026-12-02T08:54:06Z", "daily": "The market stayed weak under the surface while the short-term picture improved. Only 23 of 285 crypto contracts sit above their 50-day average, and bitcoin is below both its 20-day and 50-day averages; the digest's weather for 1 December reads down and stormy. Even so, 193 of 289 contracts are higher than a week ago, and holding everything on the page returned about 3.5% over the last 24 hours against 0.44% for bitcoin alone. The largest 24-hour rises were GTLB (up 34.19%), VANA (up 13.77%), CBRS (up 12.60%), SHAZ and DJT. The largest falls were RIVER (down 38.23%), CRDO (down 15.16%), LIGHT, OKTA and CASHCAT. The digest logged 145 unusual events in the 24 hours to 08:00 UTC on 2 December, led by CBRS, which rose 17.9% in 4 hours on heavy volume. TRUMP rose 28.4%, VANA rose 19.8% and SKY beat bitcoin by 17.3%. BRKB traded 98.6 times its average volume, and CGNX, BERA, SUSHI and COAI also saw unusual volume. For CBRS a reason was found and is given below. For TRUMP the coverage read pointed only tentatively to the wider crypto rebound and named no specific trigger, so no clear reason was found. For VANA, SKY, BRKB and CGNX no clear reason was found. Nothing is on the calendar today; the US employment report is due on 4 December and the Federal Reserve rate decision on 9 December.", "reasons": [{"ticker": "CBRS", "reason": "Cerebras and Nvidia announced a partnership on 1 December that pairs Nvidia servers with Cerebras inference chips to speed up AI agents, with Nvidia processors handling prompts and Cerebras chips generating the output. Yahoo Finance reported the shares up about 20% before the market opened on the news.", "link": "https://finance.yahoo.com/technology/article/cerebras-stock-soars-20-on-news-of-team-up-with-nvidia-131325797.html", "source": "Yahoo Finance"}]}
+{
+ "version": 1,
+ "written_at": "2026-12-03T01:22:05Z",
+ "digest_built": "2026-12-03T00:54:06Z",
+ "daily": "The market read negative on every gauge: trend 1 of 10, momentum 4 of 10, stretch 1 of 10, with bitcoin below its 20 and 50-day averages. Only 23 of 285 crypto contracts were above their 50-day average, and the weather for 2 December was down and stormy. The standout was MEME, up 93.62% over 24 hours after a 107.9% rise in 4 hours, the most extreme in 6,750 bars, on volume 788 times its 20-bar average; it took five of the ten highest ranked events. APE was the largest faller at -21.63%, with volume 87.1 times its average. Other large rises were BILL +35.12%, INFQ +13.23%, SAHARA +12.62% and QNT +12.44%; other large falls were CRM -12.20%, GTLB -11.67%, H -9.55% and VANA -9.40%. Palladium (XPD) rose 5.9% in 4 hours, its most extreme move in 1,819 bars, and ANIME, BILL and USO all saw unusual volume. For XPD, ANIME, BILL and USO no clear reason was found. Among the paper strategies, measured since their books started on 30 November, Breakout leads at +4.83% and New-listing fade is last at -6.87%; Hold BTC is at -1.47% and Hold everything at +2.30%. Scheduled: the US employment report on 4 December, the Federal Reserve rate decision on 9 December and US CPI on 10 December.",
+ "reasons": [
+  {
+   "ticker": "MEME",
+   "reason": "Upbit, the largest exchange in South Korea, announced it would list the token (under the ticker MEME2) on its won and USDT markets, with trading starting on 2 December. Crypto Briefing reported the price had already climbed on rumours before the announcement and jumped further once it was confirmed.",
+   "link": "https://cryptobriefing.com/upbit-lists-meme-token-165-percent-surge/",
+   "source": "Crypto Briefing"
+  },
+  {
+   "ticker": "APE",
+   "reason": "Cointelegraph reported that an attacker exploited a bug in a yield feature of ApeChain to inflate 1 APE into about 268 million, then bridged roughly 138 million APE (about $9.9 million) to Ethereum. The chain was paused, the remaining tokens were frozen and a 10% bounty was offered for the return of funds.",
+   "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+   "source": "Cointelegraph"
+  }
+ ]
+}
