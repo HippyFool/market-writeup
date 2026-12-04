@@ -1,20 +1,32 @@
 {
  "version": 1,
- "written_at": "2026-12-03T01:22:05Z",
- "digest_built": "2026-12-03T00:54:06Z",
- "daily": "The market read negative on every gauge: trend 1 of 10, momentum 4 of 10, stretch 1 of 10, with bitcoin below its 20 and 50-day averages. Only 23 of 285 crypto contracts were above their 50-day average, and the weather for 2 December was down and stormy. The standout was MEME, up 93.62% over 24 hours after a 107.9% rise in 4 hours, the most extreme in 6,750 bars, on volume 788 times its 20-bar average; it took five of the ten highest ranked events. APE was the largest faller at -21.63%, with volume 87.1 times its average. Other large rises were BILL +35.12%, INFQ +13.23%, SAHARA +12.62% and QNT +12.44%; other large falls were CRM -12.20%, GTLB -11.67%, H -9.55% and VANA -9.40%. Palladium (XPD) rose 5.9% in 4 hours, its most extreme move in 1,819 bars, and ANIME, BILL and USO all saw unusual volume. For XPD, ANIME, BILL and USO no clear reason was found. Among the paper strategies, measured since their books started on 30 November, Breakout leads at +4.83% and New-listing fade is last at -6.87%; Hold BTC is at -1.47% and Hold everything at +2.30%. Scheduled: the US employment report on 4 December, the Federal Reserve rate decision on 9 December and US CPI on 10 December.",
+ "written_at": "2026-12-04T01:22:05Z",
+ "digest_built": "2026-12-04T00:54:03Z",
+ "daily": "A heavy day down. Bitcoin fell 10.3% in a day and 85% of 289 crypto contracts fell with it. Only 21 of 285 crypto contracts sit above their 50-day average, 61 are stretched down against 2 stretched up, and the page's weather reads down and stormy. Against that, a small group rose hard: SNXX +46.00%, STRK +37.05%, MINIMAX +33.03%, QNT +28.36% and ZEC +22.53% over 24 hours. ALGO rose 17.6% in 4 hours on volume 49.3 times its usual, STRK traded 27.1 times its usual volume and ZEC rose 26.2% in 4 hours. News reports tie both the fall and these rises to one story, a warning about the safety of current encryption, with coins that have quantum-resistant plans drawing buyers. The largest falls were PARTI -36.94%, NES -28.95%, MSTU -26.13%, BILL -23.17% and MEME -19.34%. GOOGL, AAPL, META and NG appear in the events because they beat bitcoin by 12.5% to 18.6% over 7 four-hour bars while bitcoin dropped; no separate reason was looked up for them. Of the paper strategies, measured since the books started on 30 November, Surge fade leads at +9.53% and Hold BTC is last at -11.28%. Scheduled today: the US employment report at 13:30 UTC.",
  "reasons": [
   {
-   "ticker": "MEME",
-   "reason": "Upbit, the largest exchange in South Korea, announced it would list the token (under the ticker MEME2) on its won and USDT markets, with trading starting on 2 December. Crypto Briefing reported the price had already climbed on rumours before the announcement and jumped further once it was confirmed.",
-   "link": "https://cryptobriefing.com/upbit-lists-meme-token-165-percent-surge/",
-   "source": "Crypto Briefing"
+   "ticker": "MARKET",
+   "reason": "Forbes reported that bitcoin fell more than 10% to its lowest in over two years after the NSA said AI companies had privately shared findings that could affect some cryptographic systems, and eight large technology firms backed guidance to move to newer encryption standards quickly. No specific flaw was named.",
+   "link": "https://www.forbes.com/sites/siladityaray/2026/12/03/bitcoin-plummets-more-than-10-as-tech-giants-and-nsa-issue-encryption-warnings/",
+   "source": "Forbes"
   },
   {
-   "ticker": "APE",
-   "reason": "Cointelegraph reported that an attacker exploited a bug in a yield feature of ApeChain to inflate 1 APE into about 268 million, then bridged roughly 138 million APE (about $9.9 million) to Ethereum. The chain was paused, the remaining tokens were frozen and a 10% bounty was offered for the return of funds.",
-   "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
-   "source": "Cointelegraph"
+   "ticker": "ALGO",
+   "reason": "Decrypt reported that Algorand rose against the sell-off as worry about attacks on encryption turned attention to coins with post-quantum protection. Algorand pointed out that it has used post-quantum Falcon signatures in production since 2022.",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html",
+   "source": "Decrypt, on Yahoo Finance"
+  },
+  {
+   "ticker": "STRK",
+   "reason": "CoinCodex tied the rise and the jump in trading volume to the same quantum-security worry, which drew attention to the post-quantum roadmap Starknet published in June 2026. The article names no new announcement on the day.",
+   "link": "https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention",
+   "source": "CoinCodex"
+  },
+  {
+   "ticker": "ZEC",
+   "reason": "Crypto Briefing said the main driver appears to be a Zcash developer announcement of an upgrade called Bonsai, a step toward post-quantum signatures, landing as the NSA called for a move to post-quantum cryptography. It also cited heavier futures trading and short liquidations.",
+   "link": "https://cryptobriefing.com/zcash-surges-30-percent-above-900/",
+   "source": "Crypto Briefing"
   }
  ]
 }
