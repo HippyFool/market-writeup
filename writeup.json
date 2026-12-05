@@ -1,32 +1,38 @@
 {
  "version": 1,
- "written_at": "2026-12-04T01:22:05Z",
- "digest_built": "2026-12-04T00:54:03Z",
- "daily": "A heavy day down. Bitcoin fell 10.3% in a day and 85% of 289 crypto contracts fell with it. Only 21 of 285 crypto contracts sit above their 50-day average, 61 are stretched down against 2 stretched up, and the page's weather reads down and stormy. Against that, a small group rose hard: SNXX +46.00%, STRK +37.05%, MINIMAX +33.03%, QNT +28.36% and ZEC +22.53% over 24 hours. ALGO rose 17.6% in 4 hours on volume 49.3 times its usual, STRK traded 27.1 times its usual volume and ZEC rose 26.2% in 4 hours. News reports tie both the fall and these rises to one story, a warning about the safety of current encryption, with coins that have quantum-resistant plans drawing buyers. The largest falls were PARTI -36.94%, NES -28.95%, MSTU -26.13%, BILL -23.17% and MEME -19.34%. GOOGL, AAPL, META and NG appear in the events because they beat bitcoin by 12.5% to 18.6% over 7 four-hour bars while bitcoin dropped; no separate reason was looked up for them. Of the paper strategies, measured since the books started on 30 November, Surge fade leads at +9.53% and Hold BTC is last at -11.28%. Scheduled today: the US employment report at 13:30 UTC.",
+ "written_at": "2026-12-05T01:22:14Z",
+ "digest_built": "2026-12-05T00:54:00Z",
+ "daily": "A second heavy day down, and a worse one. Bitcoin fell 13.9% in a day and 98% of 288 crypto contracts fell with it; 49 of 259 had an unusual move. Only 10 of 284 crypto contracts sit above their 50-day average, 215 are stretched down against 2 stretched up, and the page's weather reads down and stormy. News reports tie the fall to a warning from the US National Security Agency about the safety of current encryption. The largest 24-hour falls were AKE -44.80%, JCT -41.02%, H -39.74%, LAB -39.72% and RIVER -37.21%. BNB fell 10.9% in 4 hours, a move seen in 1 bar in 4,327, and TRIA fell 25.2% in 4 hours. The largest rises were BTW +28.42%, SOXS +25.24%, SKDD +18.30%, SSPC +13.04% and UVXY +12.63%. STABLE traded 1186.6 times its usual 4-hour volume and GPS reached an RSI of 12; for STABLE, TRIA and GPS no clear reason was found. Two contracts were newly listed, IBIT and BITO, and SOPH is no longer listed. Of the paper strategies, measured since the books started on 30 November, Surge fade leads at +25.43% and Own trend is second at +12.51%, while Hold BTC is last at -24.81% and Hold everything is at -18.63%. Nothing is scheduled today; the US Federal Reserve rate decision is on 9 December and US CPI on 10 December at 13:30 UTC.",
  "reasons": [
   {
    "ticker": "MARKET",
-   "reason": "Forbes reported that bitcoin fell more than 10% to its lowest in over two years after the NSA said AI companies had privately shared findings that could affect some cryptographic systems, and eight large technology firms backed guidance to move to newer encryption standards quickly. No specific flaw was named.",
-   "link": "https://www.forbes.com/sites/siladityaray/2026/12/03/bitcoin-plummets-more-than-10-as-tech-giants-and-nsa-issue-encryption-warnings/",
-   "source": "Forbes"
+   "reason": "The Associated Press reported that the US National Security Agency said this week that AI models had found weak spots in some of the mathematics that secures data online, and urged a faster move to quantum-resistant cryptography. Officials said there is no immediate, widespread threat and bitcoin was not named, but it fell below $50,000 for the first time in three years.",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/why-cybersecurity-scare-sent-bitcoin-205856529.html",
+   "source": "Associated Press, on Yahoo Finance"
   },
   {
-   "ticker": "ALGO",
-   "reason": "Decrypt reported that Algorand rose against the sell-off as worry about attacks on encryption turned attention to coins with post-quantum protection. Algorand pointed out that it has used post-quantum Falcon signatures in production since 2022.",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html",
-   "source": "Decrypt, on Yahoo Finance"
+   "ticker": "BNB",
+   "reason": "CoinGape put the fall below $500 down mainly to the wider sell-off and extreme fear over AI and quantum security. It also pointed to crowded futures positions in BNB, with open interest at its highest since late October and long positions being liquidated, and to weak demand for BNB funds.",
+   "link": "https://coingape.com/markets/binance-coin-price-crashes-below-500-to-two-year-low-how-low-can-bnb-go/",
+   "source": "CoinGape"
   },
   {
-   "ticker": "STRK",
-   "reason": "CoinCodex tied the rise and the jump in trading volume to the same quantum-security worry, which drew attention to the post-quantum roadmap Starknet published in June 2026. The article names no new announcement on the day.",
-   "link": "https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention",
-   "source": "CoinCodex"
+   "ticker": "IBIT",
+   "reason": "An OKX notice dated 4 December says the exchange opened a USDT-margined perpetual contract on IBIT at 09:30 UTC that day, which is why it appears as a new listing. The notice gives no reason for the listing.",
+   "link": "https://www.okx.com/en-us/help/okx-to-list-tradfi-perpetual-futures-for-ibit-and-bito",
+   "source": "OKX"
   },
   {
-   "ticker": "ZEC",
-   "reason": "Crypto Briefing said the main driver appears to be a Zcash developer announcement of an upgrade called Bonsai, a step toward post-quantum signatures, landing as the NSA called for a move to post-quantum cryptography. It also cited heavier futures trading and short liquidations.",
-   "link": "https://cryptobriefing.com/zcash-surges-30-percent-above-900/",
-   "source": "Crypto Briefing"
+   "ticker": "BITO",
+   "reason": "The same OKX notice says a USDT-margined perpetual contract on BITO opened at 09:45 UTC on 4 December, which is why it appears as a new listing. The notice gives no reason for the listing.",
+   "link": "https://www.okx.com/en-us/help/okx-to-list-tradfi-perpetual-futures-for-ibit-and-bito",
+   "source": "OKX"
+  },
+  {
+   "ticker": "SOPH",
+   "reason": "An OKX notice dated 1 December says the exchange delisted its SOPH perpetual contracts at 08:00 UTC on 4 December, with open positions settled at an average of the index price over the hour before. The only reason it gives is to keep the market fair and limit risk.",
+   "link": "https://www.okx.com/en-us/help/okx-to-delist-perpetual-futures-for-sophusdt-and-x-perp-for-sophusd",
+   "source": "OKX"
   }
  ]
 }
