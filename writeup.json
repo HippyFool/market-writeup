@@ -1,38 +1,24 @@
 {
  "version": 1,
- "written_at": "2026-12-05T01:22:14Z",
+ "written_at": "2026-12-07T01:27:15Z",
  "digest_built": "2026-12-05T00:54:00Z",
- "daily": "A second heavy day down, and a worse one. Bitcoin fell 13.9% in a day and 98% of 288 crypto contracts fell with it; 49 of 259 had an unusual move. Only 10 of 284 crypto contracts sit above their 50-day average, 215 are stretched down against 2 stretched up, and the page's weather reads down and stormy. News reports tie the fall to a warning from the US National Security Agency about the safety of current encryption. The largest 24-hour falls were AKE -44.80%, JCT -41.02%, H -39.74%, LAB -39.72% and RIVER -37.21%. BNB fell 10.9% in 4 hours, a move seen in 1 bar in 4,327, and TRIA fell 25.2% in 4 hours. The largest rises were BTW +28.42%, SOXS +25.24%, SKDD +18.30%, SSPC +13.04% and UVXY +12.63%. STABLE traded 1186.6 times its usual 4-hour volume and GPS reached an RSI of 12; for STABLE, TRIA and GPS no clear reason was found. Two contracts were newly listed, IBIT and BITO, and SOPH is no longer listed. Of the paper strategies, measured since the books started on 30 November, Surge fade leads at +25.43% and Own trend is second at +12.51%, while Hold BTC is last at -24.81% and Hold everything is at -18.63%. Nothing is scheduled today; the US Federal Reserve rate decision is on 9 December and US CPI on 10 December at 13:30 UTC.",
+ "daily": "The digest on this page has not been rebuilt since 5 December, so this note still describes the 24 hours to 00:00 UTC on 5 December and nothing later. That was a second heavy day down. Bitcoin fell 13.9% in a day and 98% of 288 crypto contracts fell with it; 49 of 259 had an unusual move. Only 10 of 284 crypto contracts were above their 50-day average, 215 were stretched down against 2 stretched up, and the weather read down and stormy. News reports tie the fall to fears about quantum computing and the safety of current encryption. The largest 24-hour falls were AKE -44.80%, JCT -41.02%, H -39.74%, LAB -39.72% and RIVER -37.21%; the largest rises were BTW +28.42%, SOXS +25.24%, SKDD +18.30%, SSPC +13.04% and UVXY +12.63%. BNB fell 10.9% in 4 hours, a move seen in 1 bar in 4,327, and TRIA fell 25.2% in 4 hours. STABLE traded 1186.6 times its usual 4-hour volume and GPS reached an RSI of 12. For TRIA, STABLE and GPS no clear reason was found. IBIT and BITO appear as newly listed contracts and SOPH as no longer listed; these are listing changes, not price moves. Of the paper strategies, measured since the books started on 30 November, Surge fade led at +25.43% and Own trend was second at +12.51%, while Hold BTC was last at -24.81% and Hold everything was at -18.63%. The calendar lists the US Federal Reserve rate decision on 9 December and US CPI on 10 December at 13:30 UTC.",
  "reasons": [
   {
    "ticker": "MARKET",
-   "reason": "The Associated Press reported that the US National Security Agency said this week that AI models had found weak spots in some of the mathematics that secures data online, and urged a faster move to quantum-resistant cryptography. Officials said there is no immediate, widespread threat and bitcoin was not named, but it fell below $50,000 for the first time in three years.",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/why-cybersecurity-scare-sent-bitcoin-205856529.html",
-   "source": "Associated Press, on Yahoo Finance"
+   "reason": "The Motley Fool, carried by Yahoo Finance, reported that bitcoin fell below $50,000 on 4 December for the first time since February 2024. It put the fall down to renewed fears that quantum computing could break the cryptography behind crypto, alongside wider weakness in risk assets and a restrictive Federal Reserve. It added that there is no evidence of an imminent threat to bitcoin.",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-4-223409868.html",
+   "source": "The Motley Fool, on Yahoo Finance"
   },
   {
    "ticker": "BNB",
-   "reason": "CoinGape put the fall below $500 down mainly to the wider sell-off and extreme fear over AI and quantum security. It also pointed to crowded futures positions in BNB, with open interest at its highest since late October and long positions being liquidated, and to weak demand for BNB funds.",
+   "reason": "CoinGape put the fall below $500 down mainly to the wider crypto sell-off, with sentiment at extreme fear over AI and quantum security. It also pointed to crowded futures positions in BNB, with open interest rising and long positions being liquidated, and to weak demand for BNB funds.",
    "link": "https://coingape.com/markets/binance-coin-price-crashes-below-500-to-two-year-low-how-low-can-bnb-go/",
    "source": "CoinGape"
-  },
-  {
-   "ticker": "IBIT",
-   "reason": "An OKX notice dated 4 December says the exchange opened a USDT-margined perpetual contract on IBIT at 09:30 UTC that day, which is why it appears as a new listing. The notice gives no reason for the listing.",
-   "link": "https://www.okx.com/en-us/help/okx-to-list-tradfi-perpetual-futures-for-ibit-and-bito",
-   "source": "OKX"
-  },
-  {
-   "ticker": "BITO",
-   "reason": "The same OKX notice says a USDT-margined perpetual contract on BITO opened at 09:45 UTC on 4 December, which is why it appears as a new listing. The notice gives no reason for the listing.",
-   "link": "https://www.okx.com/en-us/help/okx-to-list-tradfi-perpetual-futures-for-ibit-and-bito",
-   "source": "OKX"
-  },
-  {
-   "ticker": "SOPH",
-   "reason": "An OKX notice dated 1 December says the exchange delisted its SOPH perpetual contracts at 08:00 UTC on 4 December, with open positions settled at an average of the index price over the hour before. The only reason it gives is to keep the market fair and limit risk.",
-   "link": "https://www.okx.com/en-us/help/okx-to-delist-perpetual-futures-for-sophusdt-and-x-perp-for-sophusd",
-   "source": "OKX"
   }
- ]
+ ],
+ "weekly": {
+  "week_of": "2026-12-07",
+  "text": "Looking back at the week from 30 November, as far as the digests reached (the last one was built on 5 December, so the weekend is not covered). The week began weak and ended in a rout. On 1 and 2 December only about 22 of 285 crypto contracts were above their 50-day average, though single names moved hard: RIVER rose 119.71% in a day in what one report called a short squeeze, then fell 38.23% the next day, and MEME rose 93.62% after a listing on Upbit in South Korea. APE fell 21.63% after an exploit on ApeChain. Then came two heavy days down. In the 24 hours to 4 December bitcoin fell 10.3% and 85% of crypto contracts fell; in the 24 hours to 5 December bitcoin fell a further 13.9% and 98% fell, leaving 10 of 284 above their 50-day average. News reports tied both days to a warning about the safety of current encryption and to fears about quantum computing. A few coins with quantum-resistant plans rose against the fall on 3 December, among them ALGO, STRK and ZEC. OKX also added share and fund contracts during the week, including BILI, DIS, ILMN, LI, IBIT and BITO, and removed SOPH. The paper strategies started their books on 30 November; measured since that start, to 5 December, Surge fade was first at +25.43% and Hold BTC was last at -24.81%."
+ }
 }
