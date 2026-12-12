@@ -1,32 +1,6 @@
 {
  "version": 1,
- "written_at": "2026-12-08T01:22:37Z",
- "digest_built": "2026-12-08T00:54:01Z",
- "daily": "In the 24 hours to 00:00 UTC on 8 December the market stayed weak underneath while a few single names moved hard. Trend and momentum both read negative at strength 1 of 10: 16 of 285 crypto contracts were above their 50-day average, 26 of 288 were up over 7 days, and 84 were stretched down against 1 stretched up. Bitcoin was below its 20 and 50-day averages. The largest 24-hour rises were AZTEC +28.25%, ZETA +28.25%, GRVT +20.40%, SOXS +18.79% and PONS +17.89%; the largest falls were SNXX -27.27%, TSLL -23.12%, MUU -19.08%, BTW -17.58% and SOXL -17.29%. AZTEC rose 49.6% in 4 hours, its most extreme bar in 1,792, after comments by Vitalik Buterin on its security design. ZETA rose 30.9% in 4 hours on 28.7 times its usual volume. SAPIEN traded 160.1 times its usual 4-hour volume around a new listing on Upbit. Among shares, TSLA fell 8.4% in 4 hours and trailed bitcoin by 16.2% over 7 bars after Tesla and SpaceX ended merger talks; TSLL, a leveraged Tesla fund, trailed bitcoin by 24.2%. A rose 8.7% in 4 hours, CNPY traded 14.2 times its usual volume and SHEIN's price band was unusually tight. For ZETA and CNPY no clear reason was found. Of the paper strategies, measured since the books started on 30 November, Surge fade led at +18.58% and Own trend was second at +7.02%, while Hold BTC was last at -21.49% and Hold everything was at -12.07%. The calendar lists the US Federal Reserve rate decision on 9 December and US CPI on 10 December at 13:30 UTC.",
- "reasons": [
-  {
-   "ticker": "TSLA",
-   "reason": "The Motley Fool reported that Tesla shares fell about 10% on 7 December, on roughly twice their usual volume, after Tesla and SpaceX ended months of merger talks over disagreements about valuation. It said the collapse disappointed investors who had hoped for a combination of the two companies, on a day when technology shares were also weak.",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/",
-   "source": "The Motley Fool"
-  },
-  {
-   "ticker": "TSLL",
-   "reason": "TSLL is a leveraged fund that tracks Tesla shares, so it moved further than Tesla itself. The Motley Fool reported that Tesla fell about 10% on 7 December after Tesla and SpaceX ended merger talks over valuation disagreements.",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/",
-   "source": "The Motley Fool"
-  },
-  {
-   "ticker": "AZTEC",
-   "reason": "Bitcoin Sistemi reported that AZTEC futures rose about 41% in about seven minutes on 7 December after Vitalik Buterin commented on Aztec's security approach. By its account he said Aztec's mix of cryptographic checks and trusted execution environments adds protection against a risk in the BN254 curve when the right bridges are used, as a short-term path.",
-   "link": "https://en.bitcoinsistemi.com/aztec-price-surged-following-vitalik-buterin-s-statement/",
-   "source": "Bitcoin Sistemi"
-  },
-  {
-   "ticker": "SAPIEN",
-   "reason": "CoinGabbar reported that Upbit, the South Korean exchange, announced support for SAPIEN in its BTC and USDT markets on 7 December, with the start of trading moved from 6:30 p.m. to 9:30 p.m. Korean time. It said 24-hour trading volume in the token was up about 1,294% at the time of its report.",
-   "link": "https://www.coingabbar.com/en/sapien-listing-upbit-btc-usdt-markets",
-   "source": "CoinGabbar"
-  }
- ]
+ "written_at": "2026-12-12T01:27:10Z",
+ "digest_built": "2026-12-12T00:54:00Z",
+ "daily": "In the 24 hours to 00:00 UTC on 12 December the market sent mixed signals. Trend read negative at strength 1 of 10, with 23 of 287 crypto contracts above their 50-day average, and bitcoin was below its 20 and 50-day averages. Momentum read positive at strength 8 of 10, with 231 of 288 up over 7 days, while 41 contracts were stretched down against 5 stretched up. The largest 24-hour rises were CYPH +771.86%, AT +265.22%, BTW +63.07%, RIVER +46.30% and MINIMAX +33.17%; the largest falls were EDEN -30.02%, NES -28.96%, SHELL -28.01%, KITE -23.02% and STRN -19.00%. AT stood out: it rose 199.8% in 4 hours, traded 1606.1 times its usual 4-hour volume and reached an RSI of 93. RIVER rose 43.0% in 4 hours and BABY 40.5%, KITE fell 16.6% in 4 hours, and GIGGLE and PROS traded 64.6 and 184.2 times their usual volume. For AT, RIVER, BABY, KITE, GIGGLE and PROS no clear reason was found; the coverage that was read described the price moves without naming a cause. Of the paper strategies, measured since the books started on 30 November, Surge fade led at +10.99% and Own trend was second at +5.98%, while Hold BTC was last at -21.34% and Hold everything was at -9.46%. Nothing is scheduled today or in the next 7 days."
 }
