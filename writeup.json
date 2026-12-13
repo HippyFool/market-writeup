@@ -1,6 +1,14 @@
 {
  "version": 1,
- "written_at": "2026-12-12T01:27:10Z",
- "digest_built": "2026-12-12T00:54:00Z",
- "daily": "In the 24 hours to 00:00 UTC on 12 December the market sent mixed signals. Trend read negative at strength 1 of 10, with 23 of 287 crypto contracts above their 50-day average, and bitcoin was below its 20 and 50-day averages. Momentum read positive at strength 8 of 10, with 231 of 288 up over 7 days, while 41 contracts were stretched down against 5 stretched up. The largest 24-hour rises were CYPH +771.86%, AT +265.22%, BTW +63.07%, RIVER +46.30% and MINIMAX +33.17%; the largest falls were EDEN -30.02%, NES -28.96%, SHELL -28.01%, KITE -23.02% and STRN -19.00%. AT stood out: it rose 199.8% in 4 hours, traded 1606.1 times its usual 4-hour volume and reached an RSI of 93. RIVER rose 43.0% in 4 hours and BABY 40.5%, KITE fell 16.6% in 4 hours, and GIGGLE and PROS traded 64.6 and 184.2 times their usual volume. For AT, RIVER, BABY, KITE, GIGGLE and PROS no clear reason was found; the coverage that was read described the price moves without naming a cause. Of the paper strategies, measured since the books started on 30 November, Surge fade led at +10.99% and Own trend was second at +5.98%, while Hold BTC was last at -21.34% and Hold everything was at -9.46%. Nothing is scheduled today or in the next 7 days."
+ "written_at": "2026-12-13T01:22:13Z",
+ "digest_built": "2026-12-13T01:04:06Z",
+ "daily": "In the 24 hours to 00:00 UTC on 13 December the picture stayed mixed. Trend read negative at strength 1 of 10, with 23 of 287 crypto contracts above their 50-day average, and bitcoin was below its 20 and 50-day averages. Momentum read positive at strength 8 of 10, with 218 of 288 up over 7 days, while 51 contracts were stretched down against 3 stretched up. The largest 24-hour rises were PONS +25.08%, STRN +19.80%, RIVER +15.28%, GIGGLE +14.62% and SHELL +12.78%; the largest falls were TRUTH -22.12%, KITE -19.05%, UB -16.88%, BIO -11.66% and XDP -11.39%. Most of the top events were volume surges: MON traded 23.5 times its usual 4-hour volume and also rose 19.5% in 4 hours, UB traded 23.2 times, RECALL 77.9 times, DOOD 48.1 times, CORE 22.6 times and MEW 19.4 times. EDEN rose 43.9% in 4 hours, BARD rose 24.5% and KITE fell 15.9%. UB fell ahead of a scheduled token release; see the reason below. For MON, EDEN, RECALL, KITE, DOOD and BARD no clear reason was found; the coverage that was read described the moves without naming a cause. Of the paper strategies, measured since the books started on 30 November, Surge fade led at +10.70% and Own trend was second at +6.20%, while Hold BTC was last at -20.59% and Hold everything was at -9.72%. Nothing is scheduled today or in the next 7 days.",
+ "reasons": [
+  {
+   "ticker": "UB",
+   "reason": "TokenPost reported that UB fell about 16% in 24 hours ahead of a scheduled release of about 312 million tokens on 12 December, worth roughly $27.1 million and equal to 5.88% of the circulating supply. The report tied the fall to the coming release in its headline but did not state outright that the release caused it.",
+   "link": "https://www.tokenpost.com/news/investing/73701",
+   "source": "TokenPost"
+  }
+ ]
 }
