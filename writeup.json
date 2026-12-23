@@ -1,1 +1,27 @@
-{"version": 2, "written_at": "2026-12-22T01:21:09Z", "digest_built": "2026-12-22T01:04:07Z", "daily": "Crypto stayed weak: the trend reading is negative with 30 of 286 crypto contracts above their 50-day average, and bitcoin is below its 20 and 50-day averages. Momentum is positive, with 175 of 288 up over 7 days. The largest 24-hour rises were HOME +112.59%, KAT +21.61% and EDGE +18.54%; the largest falls were INIT -42.50%, ONDO -21.57% and RESOLV -18.94%. HOME rose 91.8% in 4 hours on volume 244.0 times its 20-bar average, and KAT traded 144.8 times its average. For HOME, KAT and ASTS no clear reason was found. The paper books, measured since 30 November and not over one day: Surge fade +32.48% (place 1 of 19), Own trend +5.59% and Crowded longs +2.76%; the two yardsticks, Hold BTC -25.07% and Hold everything -12.65%. Scheduled for 23 December: US GDP and US PCE releases at 13:30 UTC.", "ideas_note": "i-0028 was raised today and is inconclusive, meeting 0 of 7 checks; i-0029 and i-0030 were raised and dropped today on held-back data. i-0020, i-0009 and i-0004 are still watched, meeting 1 of 7 checks each with no forward trades; i-0022, i-0016 and i-0013 are inconclusive. The real search count gave 105 candidates against 101 to 141 with shifted dates, which is no more than luck gives, and 3 of 26 looks at held-back data passed. No idea has met every check.", "questions": [{"about": "i-0028", "text": "Its held-back check is not possible and its days of condition are not counted yet. How many days of its condition are needed before that check can be run?"}, {"about": "BOOKS", "text": "The digest says luck alone would put about 17 of 17 books ahead of both yardsticks. Does being ahead of them then say little about the strategies?"}], "suggestions": [{"name": "Volume ratio spread", "text": "The digest shows volume at 244.0 times average for HOME while most contracts were quiet, and a wide spread of such ratios might mark days when few coins drive events. It would not if trades on wide-spread days do no better than other days."}]}
+{
+ "version": 2,
+ "written_at": "2026-12-23T01:21:03Z",
+ "digest_built": "2026-12-23T01:04:07Z",
+ "daily": "Bitcoin rose 6.7% in one day, the top event in the digest. Even so the trend reading is still negative, with 34 of 286 crypto contracts above their 50-day average, while momentum is positive with 233 of 288 up over 7 days. The largest 24-hour rises were CYPH +30.64%, ZEC +28.12% and STRK +16.64%; the largest falls were O -34.96%, BTW -28.21% and AXTI -14.72%. For ZEC, CYPH and O no clear reason was found. Since the paper books started on 30 November, Surge fade is at +29.03% (place 1 of 19), Crash bounce +4.20%, Hold BTC -20.87%, Hold everything -10.48% and Breakout -26.86%. US GDP and PCE releases are scheduled today at 13:30 UTC.",
+ "ideas_note": "A new idea, i-0033, was raised from the search and is being watched, with no forward trades. Ideas i-0031 and i-0032 were dropped on held-back data. The others are as they were: i-0020 still meets 1 of 7 checks, and none has met every check.",
+ "questions": [
+  {
+   "about": "i-0033",
+   "text": "It was raised today from 187 trades on 105 days, with 269 held-back trades on 167 days. Is that more than the search's own luck counts would give?"
+  },
+  {
+   "about": "SEARCH",
+   "text": "Two more ideas were dropped today, with 4 passes in 29 looks at held-back data. Is that pass rate any different from what luck gives?"
+  },
+  {
+   "about": "BOOKS",
+   "text": "Surge fade leads at +29.03% since 30 November, helped last week most by JELLYJELLY and O. How much of its lead rests on a few coins?"
+  }
+ ],
+ "suggestions": [
+  {
+   "name": "Days between trades",
+   "text": "The search does not measure how far apart an idea's entries fall, and tightly bunched entries might mean few real spells. It would not if spaced and bunched ideas show similar held-back results."
+  }
+ ]
+}
