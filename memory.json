@@ -1,12 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-23T01:21:03Z",
+ "updated": "2026-12-24T01:21:29Z",
  "ideas": {
   "i-0009": [
-   {
-    "date": "2026-12-18",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
    {
     "date": "2026-12-19",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
@@ -21,15 +17,15 @@
    },
    {
     "date": "2026-12-23",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-24",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0004": [
    {
-    "date": "2026-12-18",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-19",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    },
@@ -43,15 +39,15 @@
    },
    {
     "date": "2026-12-23",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-24",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0013": [
    {
-    "date": "2026-12-18",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-19",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -65,15 +61,15 @@
    },
    {
     "date": "2026-12-23",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-24",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0016": [
    {
-    "date": "2026-12-18",
-    "text": "Raised, inconclusive, long after bitcoin-day 1D up, 121 trades on 121 days, no held-back check possible."
-   },
-   {
     "date": "2026-12-19",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -87,6 +83,10 @@
    },
    {
     "date": "2026-12-23",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-24",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
@@ -106,6 +106,10 @@
    {
     "date": "2026-12-23",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-24",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0022": [
@@ -120,6 +124,10 @@
    {
     "date": "2026-12-23",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-24",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0028": [
@@ -130,12 +138,20 @@
    {
     "date": "2026-12-23",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-24",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0033": [
    {
     "date": "2026-12-23",
     "text": "Raised today, watching, short after volume 1D neutral with a 3-day change in its bottom fifth, hedged with bitcoin, no forward trades."
+   },
+   {
+    "date": "2026-12-24",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ]
  },
@@ -224,6 +240,21 @@
    "date": "2026-12-23",
    "about": "BOOKS",
    "text": "Surge fade leads at +29.03% since 30 November, helped last week most by JELLYJELLY and O. How much of its lead rests on a few coins?"
+  },
+  {
+   "date": "2026-12-24",
+   "about": "SEARCH",
+   "text": "Three more ideas were dropped today, 28 in all against 4 passes in 32 looks. Do the dropped ones share the same few conditions?"
+  },
+  {
+   "date": "2026-12-24",
+   "about": "BOOKS",
+   "text": "Hold BTC is at -21.65% and Hold everything at -10.08% since 30 November. How many books are ahead of them only because they held fewer long positions?"
+  },
+  {
+   "date": "2026-12-24",
+   "about": "i-0004",
+   "text": "Its trades come from 74 days in discovery and 93 days held-back, each held 28 days. How many separate spells do they really cover?"
   }
  ],
  "suggestions": [
@@ -261,6 +292,11 @@
    "date": "2026-12-23",
    "name": "Days between trades",
    "text": "The search does not measure how far apart an idea's entries fall, and tightly bunched entries might mean few real spells. It would not if spaced and bunched ideas show similar held-back results."
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Bitcoin 7-day change",
+   "text": "The search does not use bitcoin's own 7-day change at entry, and ideas may work in only one market phase. It would not matter if held-back results look the same in bitcoin up and down weeks."
   }
  ],
  "weekly": []
