@@ -1,12 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-25T01:20:58Z",
+ "updated": "2026-12-26T01:21:06Z",
  "ideas": {
   "i-0009": [
-   {
-    "date": "2026-12-21",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
    {
     "date": "2026-12-22",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
@@ -21,15 +17,15 @@
    },
    {
     "date": "2026-12-25",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-26",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0004": [
    {
-    "date": "2026-12-21",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-22",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    },
@@ -43,15 +39,15 @@
    },
    {
     "date": "2026-12-25",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-26",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0013": [
    {
-    "date": "2026-12-21",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-22",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -65,15 +61,15 @@
    },
    {
     "date": "2026-12-25",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-26",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0016": [
    {
-    "date": "2026-12-21",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-22",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -87,15 +83,15 @@
    },
    {
     "date": "2026-12-25",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-26",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0020": [
    {
-    "date": "2026-12-21",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-22",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    },
@@ -109,15 +105,15 @@
    },
    {
     "date": "2026-12-25",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-26",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0022": [
    {
-    "date": "2026-12-21",
-    "text": "Raised 2026-12-20, inconclusive, long after bitcoin-day 1D up with a high distance from its 20-day average, 100 trades on 100 days, no held-back check possible."
-   },
-   {
     "date": "2026-12-22",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -131,6 +127,10 @@
    },
    {
     "date": "2026-12-25",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-26",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
@@ -150,6 +150,10 @@
    {
     "date": "2026-12-25",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-26",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0033": [
@@ -163,6 +167,10 @@
    },
    {
     "date": "2026-12-25",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-26",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ]
@@ -282,6 +290,11 @@
    "date": "2026-12-25",
    "about": "BOOKS",
    "text": "Surge fade leads at +23.64% and fell from +24.65% a day earlier. How much of its lead rests on a few coins like JELLYJELLY and O?"
+  },
+  {
+   "date": "2026-12-26",
+   "about": "BOOKS",
+   "text": "Crash bounce is at +10.35% in place 2 and Breakout at -23.38% in place 19 since 30 November. Do the two tend to move opposite ways on the same days?"
   }
  ],
  "suggestions": [
@@ -329,6 +342,11 @@
    "date": "2026-12-25",
    "name": "Breadth of 24-hour rises",
    "text": "The digest shows 85% of contracts rose in a day, and a lopsided breadth reading might separate market-wide days from single-coin days. It would not if trades started on such days do no better than trades on random days."
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Repeat volume spikes",
+   "text": "The digest notes when a volume spike fires twice in a day, as for CORE, and repeat spikes might separate sustained moves from one-off ones. It would not if ideas on repeat-spike days do no better than on single-spike days."
   }
  ],
  "weekly": []

@@ -1,27 +1,19 @@
 {
  "version": 2,
- "written_at": "2026-12-25T01:20:58Z",
- "digest_built": "2026-12-25T01:04:07Z",
- "daily": "The market trend reading is negative at 1 of 10, with 40 of 286 crypto contracts above their 50-day average, while momentum is positive at 7 of 10 with 213 of 288 up over 7 days. 85% of 288 crypto contracts rose in the day. The largest 24-hour rises were UP +47.38%, STRK +20.44% and GALA +19.81%; the largest falls were BTW -23.53%, DGAI -8.62% and DNA -6.94%. The top events were heavy volume on ZIL, FLOW, BABY, MEW and NEO, and ZIL rose 15.2% in 4 hours. For ZIL, UP, BTW and the volume spikes no clear reason was found. Since the paper books started on 30 November, Surge fade is at +23.64% (place 1 of 19), Crash bounce +10.35%, Hold BTC -18.22%, Hold everything -7.79% and Breakout -24.51%. Nothing is scheduled today.",
- "ideas_note": "Ideas i-0037, i-0038 and i-0039 were dropped today on held-back data; three ideas were raised and three dropped in the digest's day count. i-0020 and i-0033 still meet 1 of 7 checks with no forward trades, and i-0004 and i-0009 are as before. None has met every check. The search has 4 passes in 35 looks at held-back data, which is about what luck can give.",
+ "written_at": "2026-12-26T01:21:06Z",
+ "digest_built": "2026-12-26T01:04:07Z",
+ "daily": "The market stayed weak. Only 46 of 286 crypto contracts sit above their 50-day average, the trend reading is negative at 2 of 10, and bitcoin is neutral against its averages. Over 7 days 164 of 288 contracts are up. The biggest 24-hour rises were AT +35.42% and CORE +27.82%, and the biggest fall was UP -26.17%, then GALA -9.27%. CORE also had the top-ranked event, volume 38.3 times its 20-bar average. For CORE, AT and UP no clear reason was found. The paper books, measured since 30 November: Surge fade +21.38% leads, Crash bounce +10.35% is second, Breakout -23.38% is last, Hold BTC -17.21%, Hold everything -6.67%.",
+ "ideas_note": "Three new ideas (i-0040, i-0041, i-0042) were dropped today on held-back data. The four watched ideas (i-0020, i-0033, i-0009, i-0004) each still meet 1 of 7 checks with no forward trades, and the four inconclusive ones still meet none. The search shows 4 passes in 38 looks at held-back data, and 4 raised ideas are being watched.",
  "questions": [
   {
-   "about": "SEARCH",
-   "text": "Nine ideas were dropped in the last four days and 4 passed in 35 looks. Is that pass rate any different from what the shifted-date runs would give?"
-  },
-  {
-   "about": "i-0020",
-   "text": "Its held-back z of 4.3 comes with 298 trades on 188 days, each held 28 days. How many separate spells do those trades come from?"
-  },
-  {
    "about": "BOOKS",
-   "text": "Surge fade leads at +23.64% and fell from +24.65% a day earlier. How much of its lead rests on a few coins like JELLYJELLY and O?"
+   "text": "Crash bounce is at +10.35% in place 2 and Breakout at -23.38% in place 19 since 30 November. Do the two tend to move opposite ways on the same days?"
   }
  ],
  "suggestions": [
   {
-   "name": "Breadth of 24-hour rises",
-   "text": "The digest shows 85% of contracts rose in a day, and a lopsided breadth reading might separate market-wide days from single-coin days. It would not if trades started on such days do no better than trades on random days."
+   "name": "Repeat volume spikes",
+   "text": "The digest notes when a volume spike fires twice in a day, as for CORE, and repeat spikes might separate sustained moves from one-off ones. It would not if ideas on repeat-spike days do no better than on single-spike days."
   }
  ]
 }
