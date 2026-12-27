@@ -1,19 +1,27 @@
 {
  "version": 2,
- "written_at": "2026-12-26T01:21:06Z",
- "digest_built": "2026-12-26T01:04:07Z",
- "daily": "The market stayed weak. Only 46 of 286 crypto contracts sit above their 50-day average, the trend reading is negative at 2 of 10, and bitcoin is neutral against its averages. Over 7 days 164 of 288 contracts are up. The biggest 24-hour rises were AT +35.42% and CORE +27.82%, and the biggest fall was UP -26.17%, then GALA -9.27%. CORE also had the top-ranked event, volume 38.3 times its 20-bar average. For CORE, AT and UP no clear reason was found. The paper books, measured since 30 November: Surge fade +21.38% leads, Crash bounce +10.35% is second, Breakout -23.38% is last, Hold BTC -17.21%, Hold everything -6.67%.",
- "ideas_note": "Three new ideas (i-0040, i-0041, i-0042) were dropped today on held-back data. The four watched ideas (i-0020, i-0033, i-0009, i-0004) each still meet 1 of 7 checks with no forward trades, and the four inconclusive ones still meet none. The search shows 4 passes in 38 looks at held-back data, and 4 raised ideas are being watched.",
+ "written_at": "2026-12-27T01:20:55Z",
+ "digest_built": "2026-12-27T01:04:07Z",
+ "daily": "The market stayed weak. Only 45 of 286 crypto contracts sit above their 50-day average, the trend reading is negative at 2 of 10, and bitcoin is neutral against its averages. Over 7 days 100 of 288 contracts are up. The biggest 24-hour rises were MOVE +27.54% and RLS +20.32%, and the biggest falls were TRUTH -32.21% and BTW -17.76%. MOVE also had three of the top events, with volume 170.2 times its 20-bar average on the 4H chart and a 25.8% rise in 4 hours. For MOVE and TRUTH no clear reason was found. The paper books, measured since 30 November, show Surge fade at +25.81% in place 1 of 19, Crash bounce at +10.35% and Own trend at +3.79%, while Hold BTC is at -17.84% and Breakout at -23.43%.",
+ "ideas_note": "Three ideas were raised and three dropped on the held-back data today. The eight ideas still listed are as they were: four watching, each meeting 1 of 7 checks, and four inconclusive, meeting none. None has any forward trades yet.",
+ "ideas_weekly": {
+  "week_ending": "2026-12-27",
+  "text": "A week with no idea passing the bar. i-0020, the strongest watched, meets 1 of 7 checks with a held-back z of 4.3 and no forward trades, and its trades are held 28 days each so they may come from few separate spells. The search's own lines show 4 passes in 41 looks at held-back data, with 37 dropped, so a few passes are what luck alone could give. i-0033 stayed at 1 of 7 and i-0022, i-0016, i-0013 and i-0028 stayed at 0 of 7. Many ideas were raised and dropped within days, which fits the shifted-date runs finding candidates too. No idea has been called good, and none has forward evidence."
+ },
  "questions": [
   {
-   "about": "BOOKS",
-   "text": "Crash bounce is at +10.35% in place 2 and Breakout at -23.38% in place 19 since 30 November. Do the two tend to move opposite ways on the same days?"
+   "about": "SEARCH",
+   "text": "Three more ideas were dropped today, with 4 passes in 41 looks at held-back data. Is that close to what the shifted-date runs would give?"
+  },
+  {
+   "about": "i-0009",
+   "text": "It has 13 forward days of its condition but no forward trades. How many more days before a forward trade can exist?"
   }
  ],
  "suggestions": [
   {
-   "name": "Repeat volume spikes",
-   "text": "The digest notes when a volume spike fires twice in a day, as for CORE, and repeat spikes might separate sustained moves from one-off ones. It would not if ideas on repeat-spike days do no better than on single-spike days."
+   "name": "Idea age at drop",
+   "text": "The search does not record how many days an idea lives before it is dropped, and short lives might mark luck. It would not if short-lived and long-lived ideas show similar held-back results."
   }
  ]
 }
