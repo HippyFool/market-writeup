@@ -1,12 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-27T01:20:55Z",
+ "updated": "2026-12-28T01:21:06Z",
  "ideas": {
   "i-0009": [
-   {
-    "date": "2026-12-23",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
    {
     "date": "2026-12-24",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
@@ -21,15 +17,15 @@
    },
    {
     "date": "2026-12-27",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-28",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0004": [
    {
-    "date": "2026-12-23",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-24",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    },
@@ -43,15 +39,15 @@
    },
    {
     "date": "2026-12-27",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-28",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0013": [
    {
-    "date": "2026-12-23",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-24",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -65,15 +61,15 @@
    },
    {
     "date": "2026-12-27",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-28",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0016": [
    {
-    "date": "2026-12-23",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-24",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -87,15 +83,15 @@
    },
    {
     "date": "2026-12-27",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-28",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0020": [
    {
-    "date": "2026-12-23",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-24",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    },
@@ -109,15 +105,15 @@
    },
    {
     "date": "2026-12-27",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-28",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0022": [
    {
-    "date": "2026-12-23",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-24",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -131,15 +127,15 @@
    },
    {
     "date": "2026-12-27",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-28",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0028": [
    {
-    "date": "2026-12-23",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-24",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -153,15 +149,15 @@
    },
    {
     "date": "2026-12-27",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-28",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0033": [
    {
-    "date": "2026-12-23",
-    "text": "Raised today, watching, short after volume 1D neutral with a 3-day change in its bottom fifth, hedged with bitcoin, no forward trades."
-   },
-   {
     "date": "2026-12-24",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    },
@@ -175,6 +171,10 @@
    },
    {
     "date": "2026-12-27",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2026-12-28",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ]
@@ -309,6 +309,21 @@
    "date": "2026-12-27",
    "about": "i-0009",
    "text": "It has 13 forward days of its condition but no forward trades. How many more days before a forward trade can exist?"
+  },
+  {
+   "date": "2026-12-28",
+   "about": "SEARCH",
+   "text": "The search now shows 44 looks at held-back data with 4 passed and 40 dropped. Is that close to what the shifted-date runs would pass by luck?"
+  },
+  {
+   "date": "2026-12-28",
+   "about": "BOOKS",
+   "text": "Breakout is at -26.51% since 30 November and lost most last week on PONS and USELESS. How much of its place 19 of 19 comes from those two coins?"
+  },
+  {
+   "date": "2026-12-28",
+   "about": "i-0033",
+   "text": "It has 269 held-back trades on 167 days, each held 28 days. How many separate spells do those trades come from?"
   }
  ],
  "suggestions": [
@@ -366,6 +381,11 @@
    "date": "2026-12-27",
    "name": "Idea age at drop",
    "text": "The search does not record how many days an idea lives before it is dropped, and short lives might mark luck. It would not if short-lived and long-lived ideas show similar held-back results."
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Held-back to discovery days",
+   "text": "The ratio of an idea's held-back days to its discovery days is not a measure the search uses, and a low ratio might flag thin evidence. It would not if ideas with low ratios drop no more often than the rest."
   }
  ],
  "weekly": [
