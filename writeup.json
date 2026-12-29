@@ -1,31 +1,27 @@
 {
  "version": 2,
- "written_at": "2026-12-28T01:21:06Z",
- "digest_built": "2026-12-28T01:04:07Z",
- "daily": "The market stayed weak. Only 43 of 286 crypto contracts sit above their 50-day average, the trend reading is negative at 2 of 10, and bitcoin is neutral against its averages. Over 7 days 124 of 288 contracts are up. The biggest 24-hour rises were CORE +23.22% and HOME +19.36%, and the biggest falls were BTW -20.08% and STRN -12.48%. BIGTIME had the top two events, with volume 153.4 times its 20-bar average and a 32.3% rise in 4 hours, and PIPPIN and BEAT also had unusual volume. For BIGTIME, CORE and BTW no clear reason was found. The paper books, measured since 30 November, show Surge fade at +25.43% in place 1 of 19, Crash bounce at +10.35% and Crowded longs at +8.25%, while Hold BTC is at -18.30% and Breakout at -26.51%.",
- "weekly": {
-  "week_of": "2026-12-21",
-  "text": "In the week of 21 December the paper books were mixed. Washout gained 4.68%, Crowded longs 4.39% and Crash bounce 4.19%, with Crash bounce helped most by INIT. Hold BTC gained 6.18% in the week, though it remains well below zero since 30 November. Breakout lost 4.22% and placed 19 of 19, with PONS and USELESS costing it most. Surge fade gained 1.35%, helped by UP and AT, and Own trend lost 0.60%. These are one week's figures and say little alone."
- },
- "ideas_note": "Three ideas were dropped today on the held-back data, i-0046, i-0047 and i-0048, and the digest lists three raised. The eight ideas still listed are as they were: four watching, each meeting 1 of 7 checks, and four inconclusive, meeting none. None has any forward trades yet.",
+ "written_at": "2026-12-29T01:20:28Z",
+ "digest_built": "2026-12-29T01:04:07Z",
+ "daily": "The market stayed weak but short-term momentum improved. Only 44 of 286 crypto contracts sit above their 50-day average, the trend reading is negative at 2 of 10, and bitcoin is neutral against its averages. Over 7 days 167 of 288 contracts are up, with momentum positive at 6 of 10. The biggest 24-hour rises were HOME +54.83% and GPRO +28.90%, and the biggest falls were ZHIPU -16.43% and ACH -15.66%. The ten top events were all volume spikes, led by XAU, H, DRAM, SAMSUNG and SKHYNIX, with ROK at 334.9 times its 20-bar average volume. For these moves no clear reason was found. The paper books, measured since 30 November, show Surge fade at +27.32% in place 1 of 19, Crash bounce at +10.33% and Crowded longs at +8.28%, while Hold BTC is at -18.64% and Breakout at -25.79%.",
+ "ideas_note": "One new idea, i-0049, is now watched, with a held-back z of 10.5 that is the highest listed and no forward trades. i-0050 and i-0051 were dropped today on held-back data. The other eight are as they were: four watching, each meeting 1 of 7 checks, and four inconclusive, meeting none. The search's own lines show 5 passes in 47 looks at held-back data, so a few passes are what luck could give.",
  "questions": [
   {
+   "about": "i-0049",
+   "text": "Its 155 discovery and 107 held-back trades are each held 28 days. How many separate spells of its condition do they really come from?"
+  },
+  {
    "about": "SEARCH",
-   "text": "The search now shows 44 looks at held-back data with 4 passed and 40 dropped. Is that close to what the shifted-date runs would pass by luck?"
+   "text": "i-0049 shows a held-back z of 10.5 after 47 looks at held-back data. Is a value that large what luck among so many looks could give?"
   },
   {
    "about": "BOOKS",
-   "text": "Breakout is at -26.51% since 30 November and lost most last week on PONS and USELESS. How much of its place 19 of 19 comes from those two coins?"
-  },
-  {
-   "about": "i-0033",
-   "text": "It has 269 held-back trades on 167 days, each held 28 days. How many separate spells do those trades come from?"
+   "text": "Crash bounce gained 4.19% last week, with INIT adding 668 dollars. How much of its place 2 rests on that one coin?"
   }
  ],
  "suggestions": [
   {
-   "name": "Held-back to discovery days",
-   "text": "The ratio of an idea's held-back days to its discovery days is not a measure the search uses, and a low ratio might flag thin evidence. It would not if ideas with low ratios drop no more often than the rest."
+   "name": "Trend and momentum gap",
+   "text": "The digest shows trend negative at 2 of 10 while 7-day momentum is positive at 6 of 10, and that gap might mark turning days. It would not if trades started on gap days do no better than trades on other days."
   }
  ]
 }
