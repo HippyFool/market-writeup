@@ -1,27 +1,27 @@
 {
  "version": 2,
- "written_at": "2026-12-30T01:20:46Z",
- "digest_built": "2026-12-30T01:04:07Z",
- "daily": "The market stayed weak. Only 41 of 286 crypto contracts sit above their 50-day average, the trend reading is negative at 1 of 10, momentum is negative at 3 of 10, and 95 of 288 contracts are up over 7 days. Bitcoin is neutral against its averages. The biggest 24-hour rises were APR +20.97% and CRML +17.75%, and the biggest falls were TRUST -23.34% and GPRO -16.35%. Of the ten top events, FLEX was reported as no longer listed and the rest were mostly volume spikes, led by ZRX at 66.0 times its 20-bar average, which also rose 18.1% in 4 hours. For ZRX no clear reason was found, and none was found for the other spikes either. The paper books, measured since 30 November, show Surge fade at +29.08% in place 1 of 19, Crash bounce at +9.59% and Crowded longs at +7.37%, while Hold BTC is at -20.09% and Breakout at -25.00%.",
- "ideas_note": "One new idea, i-0054 (long for 1 day after rsi 4H down), is now watched, with no forward trades and no caveats listed. i-0052 and i-0053 were dropped on held-back data. i-0049 is still the strongest, with a held-back z of 10.5, and is the nearest to the bar at 1 of 7 checks. The search's own lines show 6 passes in 50 looks at held-back data, so a few passes are what luck could give, and none of the ideas has forward trades.",
+ "written_at": "2026-12-31T01:21:07Z",
+ "digest_built": "2026-12-31T01:04:04Z",
+ "daily": "The market stayed weak. Only 54 of 285 crypto contracts sit above their 50-day average, the trend reading is negative at 2 of 10, momentum is neutral at 5 of 10, and 153 of 287 are up over 7 days. Bitcoin is neutral against its averages. The biggest 24-hour rises were ENJ +39.73%, ACU +36.13% and CNPY +30.89%, and the biggest falls were TRUST -15.56%, MINIMAX -15.30% and BTW -15.25%. Of the ten top events, INIT was reported as no longer listed, and the rest were mostly volume spikes and sharp 4-hour rises led by ACU, ARKM and ENJ, with ARKM volume at 75.1 times its 20-bar average. For ACU, ARKM and ENJ no clear reason was found. The paper books, measured since 30 November, show Surge fade at +30.27% in place 1 of 19, Crash bounce at +9.27% and Crowded longs at +8.89%, while Hold BTC is at -15.75% and Breakout at -22.67%.",
+ "ideas_note": "Three ideas were raised and two dropped on held-back data today. The new one, i-0056 (short for 28 days, hedged with bitcoin), is watched with no forward trades and no caveats listed. i-0049 is still the strongest, with a held-back z of 10.5, meeting 1 of 7 checks and no forward trades. The others are as they were, and the search's own luck counts show many candidates from shifted dates.",
  "questions": [
   {
-   "about": "i-0054",
-   "text": "It is held only 1 day, with 2,479 discovery and 1,536 held-back trades. Do those trades come from many separate days or from a few spells of its condition?"
+   "about": "i-0056",
+   "text": "Its trades are held 28 days each, with 163 discovery and 260 held-back trades. How many separate spells of its condition do they come from?"
   },
   {
    "about": "SEARCH",
-   "text": "The search has 6 passes in 50 looks at held-back data, and the shifted-date runs find 101 to 141 candidates. How many of the 6 would luck alone give?"
+   "text": "The search now shows 7 passes in 53 looks at held-back data, and shifted-date runs find 101 to 141 candidates. How many of the 7 would luck give?"
   },
   {
    "about": "BOOKS",
-   "text": "Surge fade is at +29.08% since 30 November, ahead of all 100 random books. How much of that comes from a few coins such as UP, AT and RLS?"
+   "text": "Breakout is at -22.67% since 30 November and lost most last week on PONS and USELESS. How much of its place 19 comes from those two coins?"
   }
  ],
  "suggestions": [
   {
-   "name": "Share of volume events",
-   "text": "Volume events were 48 of 87 on the day's lines, and a day dominated by them might behave differently from one with more move events. It would not if ideas started on such days do no better than on other days."
+   "name": "Share of up contracts",
+   "text": "The digest counts 153 of 287 contracts up over 7 days while trend is negative, and the split might mark turning days the search does not use. It would not if trades on split days do no better than trades on other days."
   }
  ]
 }
