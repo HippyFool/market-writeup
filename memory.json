@@ -1,12 +1,8 @@
 {
  "version": 1,
- "updated": "2027-01-01T01:21:07Z",
+ "updated": "2027-01-02T01:21:18Z",
  "ideas": {
   "i-0009": [
-   {
-    "date": "2026-12-28",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
    {
     "date": "2026-12-29",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
@@ -21,15 +17,15 @@
    },
    {
     "date": "2027-01-01",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0004": [
    {
-    "date": "2026-12-28",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-29",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    },
@@ -43,15 +39,15 @@
    },
    {
     "date": "2027-01-01",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0013": [
    {
-    "date": "2026-12-28",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-29",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -65,15 +61,15 @@
    },
    {
     "date": "2027-01-01",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0016": [
    {
-    "date": "2026-12-28",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-29",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -87,15 +83,15 @@
    },
    {
     "date": "2027-01-01",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0020": [
    {
-    "date": "2026-12-28",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-29",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    },
@@ -109,15 +105,15 @@
    },
    {
     "date": "2027-01-01",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0022": [
    {
-    "date": "2026-12-28",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-29",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -131,15 +127,15 @@
    },
    {
     "date": "2027-01-01",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0028": [
    {
-    "date": "2026-12-28",
-    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-29",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    },
@@ -153,15 +149,15 @@
    },
    {
     "date": "2027-01-01",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
     "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ],
   "i-0033": [
    {
-    "date": "2026-12-28",
-    "text": "Still watching, meets 1 of 7 checks, no forward trades."
-   },
-   {
     "date": "2026-12-29",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    },
@@ -175,6 +171,10 @@
    },
    {
     "date": "2027-01-01",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
@@ -194,6 +194,10 @@
    {
     "date": "2027-01-01",
     "text": "Still watching, meets 1 of 7 checks, held-back z 10.5, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0054": [
@@ -208,6 +212,10 @@
    {
     "date": "2027-01-01",
     "text": "Still watching, meets 1 of 7 checks, 3 forward trades on 1 day, mean -0.47% after costs."
+   },
+   {
+    "date": "2027-01-02",
+    "text": "Still watching, meets 1 of 7 checks, 11 forward trades on 2 days, mean -0.49% after costs."
    }
   ],
   "i-0056": [
@@ -218,24 +226,40 @@
    {
     "date": "2027-01-01",
     "text": "Still watching, meets 1 of 7 checks, no forward trades."
+   },
+   {
+    "date": "2027-01-02",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0058": [
    {
     "date": "2027-01-01",
     "text": "Raised today, no forward trades, no caveats listed, checks not counted yet."
+   },
+   {
+    "date": "2027-01-02",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0059": [
    {
     "date": "2027-01-01",
     "text": "Raised today, no forward trades, no caveats listed, checks not counted yet."
+   },
+   {
+    "date": "2027-01-02",
+    "text": "Still watching, meets 1 of 7 checks, no forward trades."
    }
   ],
   "i-0060": [
    {
     "date": "2027-01-01",
     "text": "Raised today, no forward trades, no caveats listed, checks not counted yet."
+   },
+   {
+    "date": "2027-01-02",
+    "text": "Still inconclusive, meets 0 of 7 checks, no forward trades."
    }
   ]
  },
@@ -449,6 +473,21 @@
    "date": "2027-01-01",
    "about": "BOOKS",
    "text": "Since 30 November Hold BTC moved from -15.75% to -17.87% and Breakout from -22.67% to -25.77% in a day. Do these two books fall together on the same days?"
+  },
+  {
+   "date": "2027-01-02",
+   "about": "i-0054",
+   "text": "Its 11 forward trades on 2 days give a z of -19.9. Can a z that large from so few days mean much when its trades may move together on the same days?"
+  },
+  {
+   "date": "2027-01-02",
+   "about": "SEARCH",
+   "text": "Three ideas were raised and dropped the same day, 63 raised in all with 9 passes in 58 looks at held-back data. Do such quick drops count as full looks against the passes?"
+  },
+  {
+   "date": "2027-01-02",
+   "about": "BOOKS",
+   "text": "Own trend is at +4.62% in place 4 while Momentum is at -2.21% in place 11 since 30 November. Do the two hold mostly the same coins?"
   }
  ],
  "suggestions": [
@@ -531,6 +570,11 @@
    "date": "2027-01-01",
    "name": "Idea families",
    "text": "Three ideas today share the rsi 4H down base and the search counts each as a look, so counting families might show fewer real looks. It would not if siblings' held-back results differ as much as unrelated ideas' do."
+  },
+  {
+   "date": "2027-01-02",
+   "name": "Trades per forward day",
+   "text": "The digest shows i-0054 with 11 forward trades on 2 days, and trades per day might show how bunched the evidence is, a count the search does not use. It would not if ideas with many trades per day hold up on held-back data as often as the rest."
   }
  ],
  "weekly": [

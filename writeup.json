@@ -1,31 +1,27 @@
 {
  "version": 2,
- "written_at": "2027-01-01T01:21:07Z",
- "digest_built": "2027-01-01T01:04:06Z",
- "daily": "The market stayed weak. Only 55 of 285 crypto contracts sit above their 50-day average, the trend reading is negative at 2 of 10, momentum is negative at 3 of 10, and 85 of 287 are up over 7 days. Bitcoin is neutral against its averages. The biggest 24-hour rises were TRIA +35.90%, TURBO +19.34% and MINA +16.36%, and the biggest falls were HOME -24.94%, RIVER -24.72% and BTW -21.34%. The top events were MINA rising 33.7% in 4 hours, TURBO volume at 124.8 times its 20-bar average, and TRIA and XCU both rising sharply in 4 hours. For MINA, TRIA, XCU, HOME and RIVER no clear reason was found. The paper books, measured since 30 November, show Surge fade at +27.96% in place 1 of 19, Crash bounce at +9.19% and Crowded longs at +7.38%, while Hold BTC is at -17.87% and Breakout at -25.77%.",
- "ideas_note": "Three ideas were raised today, i-0058, i-0059 and i-0060, and none was dropped. i-0054 now has 3 forward trades on 1 day with a mean of -0.47% after costs, too few to say anything. i-0049 is still the strongest by held-back z at 10.5, meeting 1 of 7 checks with no forward trades. The search shows 9 passes in 55 looks at held-back data while shifted-date runs find 101 to 141 candidates, so passes may be what luck gives. The rest are as they were.",
+ "written_at": "2027-01-02T01:21:18Z",
+ "digest_built": "2027-01-02T01:04:07Z",
+ "daily": "The market stayed weak. Only 53 of 285 crypto contracts sit above their 50-day average, the trend reading is negative at 2 of 10, momentum is negative at 2 of 10, and 50 of 287 are up over 7 days. Bitcoin is neutral against its averages. The biggest 24-hour rises were BICO +31.70%, POPCAT +15.64% and FARTCOIN +13.29%, and the biggest falls were OL -17.14%, TRIA -16.60% and RIVER -12.69%. The top events were BICO volume at 108.3 times its 20-bar average and a 36.1% rise in 4 hours, plus volume spikes for FARTCOIN and POPCAT. For BICO, POPCAT, FARTCOIN, OL and TRIA no clear reason was found. The paper books, measured since 30 November, show Surge fade at +30.63% in place 1 of 19, Crash bounce at +7.99% and Crowded longs at +6.55%, while Hold BTC is at -22.48% and Breakout at -31.19%.",
+ "ideas_note": "Three ideas were raised and dropped today, i-0061, i-0062 and i-0063, so the watched list is unchanged. i-0054 now has 11 forward trades on 2 days with a mean of -0.49% after costs, too few days to say anything. No idea meets more than 1 of 7 checks. The search shows 9 passes in 58 looks at held-back data while shifted-date runs find 101 to 141 candidates, so passes may be what luck gives. The rest are as they were.",
  "questions": [
   {
    "about": "i-0054",
-   "text": "It now has 3 forward trades on 1 day at a mean of -0.47% after costs. Is that far too little to weigh against its 1,536 held-back trades?"
-  },
-  {
-   "about": "i-0059",
-   "text": "i-0054, i-0058 and i-0059 all start from rsi 4H down and hold 1 day. Are their trades mostly the same trades counted three times?"
+   "text": "Its 11 forward trades on 2 days give a z of -19.9. Can a z that large from so few days mean much when its trades may move together on the same days?"
   },
   {
    "about": "SEARCH",
-   "text": "Three ideas were raised today, 60 in all, with 9 passes in 55 looks at held-back data. Should ideas sharing one base condition count as one look?"
+   "text": "Three ideas were raised and dropped the same day, 63 raised in all with 9 passes in 58 looks at held-back data. Do such quick drops count as full looks against the passes?"
   },
   {
    "about": "BOOKS",
-   "text": "Since 30 November Hold BTC moved from -15.75% to -17.87% and Breakout from -22.67% to -25.77% in a day. Do these two books fall together on the same days?"
+   "text": "Own trend is at +4.62% in place 4 while Momentum is at -2.21% in place 11 since 30 November. Do the two hold mostly the same coins?"
   }
  ],
  "suggestions": [
   {
-   "name": "Idea families",
-   "text": "Three ideas today share the rsi 4H down base and the search counts each as a look, so counting families might show fewer real looks. It would not if siblings' held-back results differ as much as unrelated ideas' do."
+   "name": "Trades per forward day",
+   "text": "The digest shows i-0054 with 11 forward trades on 2 days, and trades per day might show how bunched the evidence is, a count the search does not use. It would not if ideas with many trades per day hold up on held-back data as often as the rest."
   }
  ]
 }
